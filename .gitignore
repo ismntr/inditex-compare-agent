@@ -37,3 +37,16 @@ keys.json
 
 # typescript
 .tsbuildinfo
+
+# editors
+.vscode
+.idea
+*.suo
+*.ntvs
+*.njsproj
+*.sln
+*.sw?
+
+# os
+Thumbs.db
+
